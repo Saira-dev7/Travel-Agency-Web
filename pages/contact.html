@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - TravelHub</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="../index.html">✈️ TravelHub</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="services.html">Services</a>
+        <ul class="dropdown-menu">
+          <li><a href="services.html">Tour Packages</a></li>
+          <li><a href="services.html">Hotel Booking</a></li>
+          <li><a href="services.html">Flight Deals</a></li>
+        </ul>
+      </li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="page">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Get in Touch</h1>
+      <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <div class="card-container">
+      <div class="card">
+        <div>
+          <h3>📍 Office Address</h3>
+          <p>123 Travel Street<br>New York, NY 10001<br>United States</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>📞 Phone Numbers</h3>
+          <p>Main: +1 (555) 123-4567<br>Toll Free: 1-800-TRAVEL-1<br>International: +1 (555) 987-6543</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>✉️ Email Address</h3>
+          <p>Support: support@travelhub.com<br>Bookings: bookings@travelhub.com<br>General: info@travelhub.com</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>🕐 Business Hours</h3>
+          <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <h2 style="margin-top: 40px; text-align: center;">Send us a Message</h2>
+    <div class="form-container">
+      <form id="contact-form" onsubmit="submitForm('contact-form', event)">
+        <div>
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required placeholder="John Doe">
+        </div>
+
+        <div>
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com">
+        </div>
+
+        <div>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+        </div>
+
+        <div>
+          <label for="subject">Subject *</label>
+          <select id="subject" name="subject" required>
+            <option value="">Select a subject</option>
+            <option value="booking">Booking Inquiry</option>
+            <option value="support">Customer Support</option>
+            <option value="feedback">Feedback</option>
+            <option value="partnership">Partnership</option>
+            <option value="complaint">Complaint</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" required placeholder="Tell us how we can help you..."></textarea>
+        </div>
+
+        <div>
+          <input type="checkbox" id="newsletter-contact" name="newsletter">
+          <label for="newsletter-contact" style="display: inline; margin: 0;">Subscribe to our newsletter</label>
+        </div>
+
+        <button type="submit" class="lg-button" style="width: 100%; margin-top: 20px;">Send Message</button>
+      </form>
+    </div>
+
+    <!-- FAQ Section -->
+    <h2 style="margin-top: 40px;">Frequently Asked Questions</h2>
+    <div class="card-container">
+      <div class="card">
+        <div>
+          <h3>❓ How do I book a package?</h3>
+          <p>Click on any package, fill in your details, and proceed to payment. You'll receive a confirmation email immediately.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>❓ Can I modify my booking?</h3>
+          <p>Yes! You can modify dates and details up to 7 days before your trip. Contact our support team for assistance.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>❓ What's your cancellation policy?</h3>
+          <p>Full refund if cancelled 30 days before travel. 50% refund for cancellations 15-29 days prior.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>❓ Do you offer travel insurance?</h3>
+          <p>Yes! We offer comprehensive travel insurance covering medical emergencies, trip cancellations, and more.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>❓ How do loyalty points work?</h3>
+          <p>Earn 10 points per dollar spent. Redeem 1000 points for $50 credit on your next booking.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>❓ Is payment secure?</h3>
+          <p>Absolutely! We use 256-bit SSL encryption and comply with PCI-DSS standards for all transactions.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Methods Table -->
+    <h2 style="margin-top: 40px;">Contact Methods Comparison</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Contact Method</th>
+            <th>Response Time</th>
+            <th>Best For</th>
+            <th>Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Phone</strong></td>
+            <td>Immediate</td>
+            <td>Urgent inquiries</td>
+            <td>Business hours</td>
+          </tr>
+          <tr>
+            <td><strong>Email</strong></td>
+            <td>2-4 hours</td>
+            <td>Detailed questions</td>
+            <td>24/7</td>
+          </tr>
+          <tr>
+            <td><strong>Live Chat</strong></td>
+            <td>Within 5 minutes</td>
+            <td>Quick support</td>
+            <td>9 AM - 10 PM</td>
+          </tr>
+          <tr>
+            <td><strong>Contact Form</strong></td>
+            <td>4-24 hours</td>
+            <td>General inquiries</td>
+            <td>24/7</td>
+          </tr>
+          <tr>
+            <td><strong>Social Media</strong></td>
+            <td>2-6 hours</td>
+            <td>Updates & feedback</td>
+            <td>24/7</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Department Info -->
+    <h2 style="margin-top: 40px;">Department Directory</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Specialty</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bookings</strong></td>
+            <td>bookings@travelhub.com</td>
+            <td>+1 (555) 111-2222</td>
+            <td>Tour & flight bookings</td>
+          </tr>
+          <tr>
+            <td><strong>Customer Support</strong></td>
+            <td>support@travelhub.com</td>
+            <td>+1 (555) 333-4444</td>
+            <td>General support & help</td>
+          </tr>
+          <tr>
+            <td><strong>Payments & Billing</strong></td>
+            <td>billing@travelhub.com</td>
+            <td>+1 (555) 555-6666</td>
+            <td>Payment issues</td>
+          </tr>
+          <tr>
+            <td><strong>Corporate & Groups</strong></td>
+            <td>groups@travelhub.com</td>
+            <td>+1 (555) 777-8888</td>
+            <td>Group bookings</td>
+          </tr>
+          <tr>
+            <td><strong>Partnerships</strong></td>
+            <td>partners@travelhub.com</td>
+            <td>+1 (555) 999-0000</td>
+            <td>Business partnerships</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h2>About TravelHub</h2>
+        <p>Your trusted partner in creating unforgettable travel experiences worldwide.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <a href="../index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cancellation Policy</a>
+      </div>
+      <div>
+        <h2>Follow Us</h2>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+    <p style="text-align: center; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
+      © 2024 TravelHub. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>

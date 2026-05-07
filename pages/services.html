@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - TravelHub</title>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="../index.html">✈️ TravelHub</a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="services.html">Services</a>
+        <ul class="dropdown-menu">
+          <li><a href="services.html">Tour Packages</a></li>
+          <li><a href="services.html">Hotel Booking</a></li>
+          <li><a href="services.html">Flight Deals</a></li>
+        </ul>
+      </li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="page">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Our Premium Services</h1>
+      <p>Discover comprehensive travel solutions tailored to your needs</p>
+    </section>
+
+    <!-- Main Services -->
+    <h2>What We Offer</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="../sources/city.svg" alt="Tour Packages">
+        <div>
+          <h3>🌍 Tour Packages</h3>
+          <p>Curated travel packages to exotic destinations with experienced guides and premium accommodations.</p>
+          <button class="sm-button" onclick="openBookingForm('Custom Tour Package')">Explore Packages</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../sources/adventure.svg" alt="Hotel Booking">
+        <div>
+          <h3>🏨 Hotel Booking</h3>
+          <p>Book from our network of 50,000+ hotels worldwide with guaranteed best rates and 24/7 support.</p>
+          <button class="sm-button" onclick="openBookingForm('Hotel Accommodation')">Search Hotels</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../sources/beach.svg" alt="Flight Deals">
+        <div>
+          <h3>✈️ Flight Deals</h3>
+          <p>Compare and book flights from major airlines with flexible payment options and travel insurance.</p>
+          <button class="sm-button" onclick="openBookingForm('Flight Booking')">Find Flights</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../sources/mountain.svg" alt="Adventure Activities">
+        <div>
+          <h3>🎯 Adventure Activities</h3>
+          <p>Thrilling experiences from skydiving to mountain climbing with expert instructors and safety gear.</p>
+          <button class="sm-button" onclick="openBookingForm('Adventure Activity')">Book Activity</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../sources/city2.svg" alt="Travel Insurance">
+        <div>
+          <h3>🛡️ Travel Insurance</h3>
+          <p>Comprehensive coverage for medical emergencies, trip cancellations, and lost luggage protection.</p>
+          <button class="sm-button" onclick="openBookingForm('Travel Insurance')">Get Insurance</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="../sources/beach2.svg" alt="Visa Assistance">
+        <div>
+          <h3>📝 Visa Assistance</h3>
+          <p>Expert guidance and document preparation for visa applications to popular travel destinations.</p>
+          <button class="sm-button" onclick="openBookingForm('Visa Assistance')">Get Help</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service Details Table -->
+    <h2 style="margin-top: 40px;">Service Comparison</h2>
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Basic Plan</th>
+            <th>Standard Plan</th>
+            <th>Premium Plan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Tour Duration</strong></td>
+            <td>Up to 5 days</td>
+            <td>5-10 days</td>
+            <td>Custom duration</td>
+          </tr>
+          <tr>
+            <td><strong>Accommodation</strong></td>
+            <td>3-star hotels</td>
+            <td>4-star hotels</td>
+            <td>5-star luxury</td>
+          </tr>
+          <tr>
+            <td><strong>Guide Service</strong></td>
+            <td>Group guide</td>
+            <td>Dedicated guide</td>
+            <td>Personal guide</td>
+          </tr>
+          <tr>
+            <td><strong>Meals Included</strong></td>
+            <td>Breakfast only</td>
+            <td>Breakfast & Dinner</td>
+            <td>All meals</td>
+          </tr>
+          <tr>
+            <td><strong>Travel Insurance</strong></td>
+            <td>Basic coverage</td>
+            <td>Standard coverage</td>
+            <td>Comprehensive</td>
+          </tr>
+          <tr>
+            <td><strong>24/7 Support</strong></td>
+            <td>Email support</td>
+            <td>Phone & Email</td>
+            <td>Dedicated support</td>
+          </tr>
+          <tr>
+            <td><strong>Price Range</strong></td>
+            <td>$500-$1,500</td>
+            <td>$1,500-$3,000</td>
+            <td>$3,000+</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Popular Destinations -->
+    <h2 style="margin-top: 40px;">Popular Destinations</h2>
+    <div class="card-container">
+      <div class="card" data-category="beach">
+        <img src="../sources/beach.svg" alt="Maldives">
+        <div>
+          <h3>🏝️ Maldives</h3>
+          <p>Overwater bungalows, pristine reefs, and world-class diving experiences await you.</p>
+          <button class="sm-button" onclick="openBookingForm('Maldives Tour')">Book Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="mountain">
+        <img src="../sources/mountain.svg" alt="Switzerland">
+        <div>
+          <h3>🏔️ Switzerland</h3>
+          <p>Majestic Alps, charming villages, and picturesque mountain landscapes.</p>
+          <button class="sm-button" onclick="openBookingForm('Switzerland Tour')">Book Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="city">
+        <img src="../sources/city.svg" alt="Japan">
+        <div>
+          <h3>🗾 Japan</h3>
+          <p>Ancient temples, modern cities, and unique cultural experiences in every corner.</p>
+          <button class="sm-button" onclick="openBookingForm('Japan Tour')">Book Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="adventure">
+        <img src="../sources/adventure.svg" alt="Peru">
+        <div>
+          <h3>🏛️ Peru</h3>
+          <p>Explore Machu Picchu and experience the wonders of the Andes.</p>
+          <button class="sm-button" onclick="openBookingForm('Peru Tour')">Book Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="beach">
+        <img src="../sources/beach2.svg" alt="Greece">
+        <div>
+          <h3>🌊 Greece</h3>
+          <p>Island hopping, ancient ruins, and Mediterranean cuisine at its finest.</p>
+          <button class="sm-button" onclick="openBookingForm('Greece Tour')">Book Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="city">
+        <img src="../sources/city2.svg" alt="Italy">
+        <div>
+          <h3>🍝 Italy</h3>
+          <p>Renaissance art, world-class food, and romantic cities like Rome and Venice.</p>
+          <button class="sm-button" onclick="openBookingForm('Italy Tour')">Book Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why Choose Us -->
+    <h2 style="margin-top: 40px;">Why Choose Our Services?</h2>
+    <div class="card-container">
+      <div class="card">
+        <div>
+          <h3>💯 100% Satisfaction</h3>
+          <p>We guarantee your satisfaction with a full refund policy if you're not happy.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>🌐 Global Reach</h3>
+          <p>Partner with local experts in over 150 countries for authentic experiences.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>💰 Best Value</h3>
+          <p>Competitive pricing without compromising on quality and service standards.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>📱 Easy Booking</h3>
+          <p>Simple, secure, and transparent booking process from start to finish.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>🎓 Experienced Team</h3>
+          <p>Over 500 travel experts with decades of combined experience.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>⭐ Top Rated</h3>
+          <p>4.9/5 rating from over 50,000 satisfied customers worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div id="booking-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeBookingForm()">&times;</span>
+      <h2>Book Your Service</h2>
+      <form onsubmit="submitBooking(event)">
+        <div>
+          <label>Package Name</label>
+          <input type="text" id="package-name" readonly>
+        </div>
+        <div>
+          <label>Full Name *</label>
+          <input type="text" id="booking-name" required>
+        </div>
+        <div>
+          <label>Email *</label>
+          <input type="email" id="booking-email" required>
+        </div>
+        <div>
+          <label>Travel Date *</label>
+          <input type="date" id="booking-date" required>
+        </div>
+        <div>
+          <label>Number of Travelers</label>
+          <input type="number" value="1" min="1">
+        </div>
+        <button type="submit" class="lg-button">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h2>About TravelHub</h2>
+        <p>Your trusted partner in creating unforgettable travel experiences worldwide.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <a href="../index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cancellation Policy</a>
+      </div>
+      <div>
+        <h2>Follow Us</h2>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+    <p style="text-align: center; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
+      © 2024 TravelHub. All rights reserved.
+    </p>
+  </footer>
+
+  <script src="../jsFile/jsFunctions.js"></script>
+</body>
+</html>
